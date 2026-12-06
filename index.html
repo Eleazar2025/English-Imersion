@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roteiro de Inglês · B1 → C2 · Fases 1 e 2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="top-row">
+      <h1>Roteiro de Inglês <small>Fases 1 e 2 · 24 semanas</small></h1>
+      <div class="top-actions">
+        <button id="btnTheme" class="ghost" title="Alternar tema">🌓</button>
+        <button id="btnMenu" class="ghost" title="Backup e opções">⚙️</button>
+      </div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-info">
+        <strong id="pctText">0%</strong>
+        <span id="countText">0 de 168 dias</span>
+        <span id="streakText">🔥 0 dias seguidos</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="bar"><div id="barFill"></div></div>
+    </div>
+  </div>
+  <div id="menu" class="menu" hidden>
+    <button id="btnExport">⬇ Exportar progresso</button>
+    <label class="filebtn">⬆ Importar progresso<input type="file" id="fileImport" accept="application/json"></label>
+    <button id="btnReset" class="danger">Apagar todo o progresso</button>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <p>Clique em uma semana para abrir o conteúdo e em um dia para ver o que estudar hoje. Marque os dias concluídos: o progresso fica salvo neste navegador.</p>
+    <div class="legend">
+      <span><i class="dot d-done"></i> concluído</span>
+      <span><i class="dot d-todo"></i> pendente</span>
+      <span>⏱ 20 min ativos/dia</span>
+    </div>
+  </section>
+  <div id="weeks"></div>
+</main>
+
+<div id="overlay" class="overlay" hidden></div>
+<aside id="panel" class="panel" hidden aria-live="polite"></aside>
+<div id="toast" class="toast" hidden></div>
+
+<script src="data1.js"></script>
+<script src="data2.js"></script>
+<script src="data3.js"></script>
+<script src="data4.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
